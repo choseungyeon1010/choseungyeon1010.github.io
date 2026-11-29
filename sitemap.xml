@@ -1,12 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://choseungyeon1010.github.io/</loc><lastmod>2026-11-24</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://choseungyeon1010.github.io/all.html</loc><lastmod>2026-11-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://choseungyeon1010.github.io/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://choseungyeon1010.github.io/all.html</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://choseungyeon1010.github.io/category/scalp.html</loc><lastmod>2026-11-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://choseungyeon1010.github.io/category/hair-type.html</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://choseungyeon1010.github.io/category/hair-type.html</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://choseungyeon1010.github.io/category/treatment.html</loc><lastmod>2026-11-22</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://choseungyeon1010.github.io/category/homecare.html</loc><lastmod>2026-11-19</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://choseungyeon1010.github.io/category/homecare.html</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://choseungyeon1010.github.io/category/grooming.html</loc><lastmod>2026-11-16</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://choseungyeon1010.github.io/posts/hair-flow-whorl.html</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://choseungyeon1010.github.io/posts/shampoo-ingredients.html</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://choseungyeon1010.github.io/posts/scalp-type.html</loc><lastmod>2026-11-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://choseungyeon1010.github.io/posts/curly-hair.html</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://choseungyeon1010.github.io/posts/perm-types.html</loc><lastmod>2026-11-22</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -25,8 +27,8 @@
   <url><loc>https://choseungyeon1010.github.io/posts/cut-consult.html</loc><lastmod>2026-10-28</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://choseungyeon1010.github.io/posts/wax-residue.html</loc><lastmod>2026-10-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://choseungyeon1010.github.io/posts/eyebrow.html</loc><lastmod>2026-10-20</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://choseungyeon1010.github.io/about.html</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://choseungyeon1010.github.io/contact.html</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://choseungyeon1010.github.io/privacy.html</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://choseungyeon1010.github.io/terms.html</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://choseungyeon1010.github.io/about.html</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://choseungyeon1010.github.io/contact.html</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://choseungyeon1010.github.io/privacy.html</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://choseungyeon1010.github.io/terms.html</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>
